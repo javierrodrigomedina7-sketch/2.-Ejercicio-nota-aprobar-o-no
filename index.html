@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Del 1 al 10</title>
+</head>
+<body>
+    
+<button onclick="comprobarNota()">Comprobar nota</button>
+
+     <script type="text/javascript">
+        function comprobarNota() {
+    let nota = Number(prompt("Dime la nota del alumno (1 al 10)"));
+
+    if (nota < 5) {
+        alert("El alumno suspende");
+    } else {
+        alert("El alumno aprueba");
+    }
+}
+
+    </script>
+</body>
+</html>
